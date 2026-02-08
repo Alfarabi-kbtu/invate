@@ -1,0 +1,324 @@
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700;900&family=Cormorant+Garamond:wght@300;400;600&display=swap');
+
+/* Общие стили */
+body {
+    background: linear-gradient(135deg, #e92264 0%, #d91d5a 100%);
+    margin: 0;
+    padding: 0;
+    font-family: 'Cormorant Garamond', serif;
+    color: #ffffff;
+    min-height: 100vh;
+}
+
+.container {
+    position: relative;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+}
+
+/* Сердечки */
+.heart {
+    position: absolute;
+    width: 30px;
+    height: 30px;
+    fill: rgba(255, 255, 255, 0.3);
+    animation: float 6s ease-in-out infinite;
+    z-index: 1;
+    pointer-events: none;
+}
+
+@keyframes float {
+    0%, 100% {
+        transform: translateY(0) rotate(0deg);
+    }
+    50% {
+        transform: translateY(-20px) rotate(5deg);
+    }
+}
+
+.heart-0 {
+    top: 8%;
+    left: 12%;
+    animation-delay: 0s;
+}
+
+.heart-1 {
+    top: 18%;
+    left: 5%;
+    animation-delay: 1s;
+}
+
+.heart-2 {
+    top: 38%;
+    left: 8%;
+    animation-delay: 2s;
+}
+
+.heart-3 {
+    top: 68%;
+    left: 6%;
+    animation-delay: 3s;
+}
+
+.heart-4 {
+    bottom: 20%;
+    left: 10%;
+    animation-delay: 4s;
+}
+
+.heart-5 {
+    top: 12%;
+    right: 8%;
+    animation-delay: 1.5s;
+}
+
+.heart-6 {
+    top: 45%;
+    right: 5%;
+    animation-delay: 2.5s;
+}
+
+.heart-7 {
+    bottom: 25%;
+    right: 12%;
+    animation-delay: 3.5s;
+}
+
+.heart-8 {
+    bottom: 10%;
+    right: 7%;
+    animation-delay: 5s;
+}
+
+/* Верхняя часть */
+.top-page {
+    padding: 60px 20px 40px;
+    text-align: center;
+    position: relative;
+    z-index: 10;
+}
+
+.headline h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: 3.5em;
+    margin: 0;
+    font-weight: 700;
+    letter-spacing: 2px;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.2);
+    color: #ffffff;
+}
+
+/* Главный блок */
+.Main-block {
+    flex: 1;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 40px 20px;
+    position: relative;
+    z-index: 10;
+    width: 100%;
+}
+
+.main-info {
+    text-align: center;
+    background: rgba(255, 255, 255, 0.1);
+    backdrop-filter: blur(10px);
+    padding: 50px 40px;
+    border-radius: 30px;
+    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.2);
+    max-width: 600px;
+    width: 90%;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+.main-info h4 {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 1.8em;
+    font-weight: 300;
+    margin: 0 0 30px 0;
+    letter-spacing: 1px;
+    color: #ffffff;
+    text-align: center;
+    width: 100%;
+}
+
+.venue {
+    font-family: 'Playfair Display', serif;
+    font-size: 3em;
+    color: #FFD700;
+    margin: 20px 0;
+    font-weight: 900;
+    text-shadow: 3px 3px 6px rgba(0, 0, 0, 0.3);
+    letter-spacing: 1px;
+    text-align: center;
+    width: 100%;
+}
+
+.date {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 2em;
+    margin: 25px 0 40px 0;
+    font-weight: 600;
+    letter-spacing: 3px;
+    color: #ffffff;
+    text-align: center;
+    width: 100%;
+}
+
+/* Маски */
+.masks-image {
+    max-width: 180px;
+    height: auto;
+    filter: drop-shadow(0 8px 16px rgba(0, 0, 0, 0.3));
+    margin: 0 15px;
+    display: inline-block;
+    transition: transform 0.3s ease;
+}
+
+.main-info > div {
+    text-align: center;
+    width: 100%;
+}
+
+.masks-image:hover {
+    transform: scale(1.05);
+}
+
+.masks-image:first-of-type {
+    transform: rotate(-10deg);
+}
+
+.masks-image:last-of-type {
+    transform: rotate(10deg);
+}
+
+.masks-image:first-of-type:hover {
+    transform: rotate(-10deg) scale(1.05);
+}
+
+.masks-image:last-of-type:hover {
+    transform: rotate(10deg) scale(1.05);
+}
+
+/* Нижняя часть */
+.bottom {
+    padding: 40px 20px 60px;
+    text-align: center;
+    position: relative;
+    z-index: 10;
+    width: 100%;
+}
+
+.rule {
+    width: 100%;
+    text-align: center;
+}
+
+.rule h5 {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 1.5em;
+    font-weight: 300;
+    margin: 0;
+    letter-spacing: 1px;
+    font-style: italic;
+    color: #ffffff;
+    text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.2);
+    text-align: center;
+    width: 100%;
+}
+
+/* Адаптивность для планшетов */
+@media (max-width: 768px) {
+    .headline h1 {
+        font-size: 2.5em;
+    }
+    
+    .venue {
+        font-size: 2.2em;
+    }
+    
+    .date {
+        font-size: 1.6em;
+    }
+    
+    .main-info h4 {
+        font-size: 1.5em;
+    }
+    
+    .masks-image {
+        max-width: 140px;
+    }
+    
+    .main-info {
+        padding: 40px 30px;
+    }
+}
+
+/* Адаптивность для мобильных */
+@media (max-width: 600px) {
+    .headline h1 {
+        font-size: 2em;
+        letter-spacing: 1px;
+    }
+    
+    .venue {
+        font-size: 1.8em;
+    }
+    
+    .date {
+        font-size: 1.3em;
+        letter-spacing: 2px;
+    }
+    
+    .main-info h4 {
+        font-size: 1.3em;
+    }
+    
+    .masks-image {
+        max-width: 110px;
+        margin: 0 10px;
+    }
+    
+    .main-info {
+        padding: 30px 20px;
+        width: 85%;
+    }
+    
+    .rule h5 {
+        font-size: 1.2em;
+    }
+    
+    .heart {
+        width: 25px;
+        height: 25px;
+    }
+    
+    .top-page {
+        padding: 40px 20px 30px;
+    }
+    
+    .bottom {
+        padding: 30px 20px 40px;
+    }
+}
+
+@media (max-width: 400px) {
+    .headline h1 {
+        font-size: 1.6em;
+    }
+    
+    .venue {
+        font-size: 1.5em;
+    }
+    
+    .masks-image {
+        max-width: 90px;
+    }
+}
